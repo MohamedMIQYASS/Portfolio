@@ -873,6 +873,30 @@ footer .depot-git {
   color: var(--accent);
 }
 
+.popup-docs-title {
+  margin-top: 18px;
+  font-size: 15px;
+  text-align: left;
+}
+
+.popup-list a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.popup-list a:hover,
+.popup-list a:focus-visible {
+  text-decoration: none;
+  opacity: 0.8;
+}
+
+.popup-docs a::before {
+  content: "📄 ";
+}
+
+
+
 .popup-imgs {
   display: flex;
   flex-wrap: wrap;
