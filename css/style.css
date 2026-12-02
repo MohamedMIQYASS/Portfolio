@@ -1128,3 +1128,11 @@ footer .depot-git {
     scroll-behavior: auto !important;
   }
 }
+
+:root.dark-mode .git,
+:root.dark-mode .book,
+:root.dark-mode .work,
+:root.dark-mode .btn img {
+    filter: brightness(0) invert(1);
+    transition: filter 0.3s ease;
+}
