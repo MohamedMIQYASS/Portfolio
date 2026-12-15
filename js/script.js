@@ -343,7 +343,33 @@ function initTheme() {
 
     updateButton();
 }
-initBanner(); 
+function initReveal() {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
+
+    const items = document.querySelectorAll(".content-section > h2, article, .veille-presentation, .veille-source, .veille-slider");
+    const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add("visible");
+            obs.unobserve(entry.target);
+        });
+    }, { threshold: 0.1 });
+
+    items.forEach(el => {
+        el.classList.add("reveal");
+        observer.observe(el);
+    });
+}
+
+function initBackToTop() {
+    const btn = document.querySelector(".back-to-top");
+    if (!btn) return;
+    const update = () => { btn.hidden = window.scrollY < 600; };
+    window.addEventListener("scroll", update, { passive: true });
+    update();
+}
+
+initBanner();
 initNav();
 initPopups();
 initContactForm();
@@ -351,3 +377,5 @@ initVeilleSlider();
 initTheme();
 initTypewriter();
 initTerminalWindow();
+initReveal();
+initBackToTop();

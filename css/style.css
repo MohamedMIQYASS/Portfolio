@@ -1160,3 +1160,188 @@ footer .depot-git {
     filter: brightness(0) invert(1);
     transition: filter 0.3s ease;
 }
+
+/* ===== Améliorations de rendu ===== */
+::selection { background: var(--accent); color: #fff; }
+
+html { scrollbar-color: var(--accent) var(--page-bg); }
+
+header {
+  background: rgba(26, 26, 26, 0.85);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+nav { background: transparent; }
+
+.hero {
+  position: relative;
+  background:
+    radial-gradient(600px circle at 90% 10%, rgba(0, 114, 255, 0.12), transparent 60%),
+    radial-gradient(500px circle at 5% 90%, rgba(0, 198, 255, 0.10), transparent 60%);
+}
+
+/* titres de section */
+.content-section > h2 {
+  position: relative;
+  padding-bottom: 18px;
+  letter-spacing: 0.02em;
+}
+
+.content-section > h2::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 70px;
+  height: 4px;
+  transform: translateX(-50%);
+  background: var(--accent-gradient);
+  border-radius: 4px;
+}
+
+.content-section { padding: 40px 0 50px; }
+
+.section-header h3 { font-size: 1.3rem; }
+
+/* cartes */
+article,
+.veille-card,
+.veille-source {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+article:not(.RESEAU):not(.CYBER):hover,
+.skill-item:hover,
+.veille-source:hover,
+.veille-card:hover {
+  box-shadow: 0 10px 25px rgba(0, 114, 255, 0.18);
+  border-color: var(--accent);
+}
+
+article h4 { margin: 12px 0 8px; }
+article p { font-size: 14px; line-height: 1.5; }
+
+.skill-item {
+  padding: 12px 6px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+}
+
+.skill-item:hover { background: var(--page-bg); }
+
+/* section Veille */
+.veille-presentation {
+  max-width: 900px;
+  margin: 0 auto 40px;
+  padding: 28px 32px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-left: 5px solid var(--accent);
+  border-radius: 15px;
+}
+
+.veille-presentation-title {
+  margin-bottom: 16px;
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+
+.veille-presentation-intro p {
+  margin-bottom: 14px;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.veille-presentation video {
+  display: block;
+  width: 100%;
+  max-width: 640px;
+  height: auto;
+  margin: 20px auto 0;
+  background: #000;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.veille-card .veille-tag { align-self: center; }
+.veille-card a { margin-top: auto; }
+
+/* popups */
+.popup-overlay {
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+}
+
+.popup { border-radius: 14px; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35); }
+
+.popup-ok {
+  background: var(--accent-gradient);
+  border-radius: 8px;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.popup-ok:hover { transform: translateY(-2px); box-shadow: 0 6px 14px rgba(0, 114, 255, 0.4); }
+
+/* pied de page */
+footer { border-top: 3px solid transparent; border-image: var(--accent-gradient) 1; }
+
+/* retour en haut */
+.back-to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: var(--accent-gradient);
+  color: #fff;
+  border-radius: 50%;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: transform 0.2s;
+}
+
+.back-to-top:hover { transform: translateY(-3px); }
+.back-to-top[hidden] { display: none; }
+
+/* apparition au défilement (propriété `translate` : n'écrase pas le hover) */
+.reveal:not(.visible) { opacity: 0; }
+.reveal.visible { animation: fade-up 0.6s ease both; }
+
+@keyframes fade-up {
+  from { opacity: 0; translate: 0 24px; }
+  to   { opacity: 1; translate: 0 0; }
+}
+
+@media (max-width: 768px) {
+  .veille-presentation { padding: 20px 18px; }
+  .content-section > h2 { font-size: 2rem; }
+}
+
+/* Veille : texte à gauche, vidéo à droite */
+.veille-presentation {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  column-gap: 32px;
+  align-items: center;
+  max-width: 1100px;
+}
+
+.veille-presentation-title { grid-column: 1 / -1; }
+
+.veille-presentation video {
+  max-width: 100%;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .veille-presentation { grid-template-columns: 1fr; }
+  .veille-presentation video { margin-top: 12px; }
+}
