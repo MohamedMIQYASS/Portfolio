@@ -933,6 +933,17 @@ footer .depot-git {
   object-fit: cover;
 }
 
+.photo-knauf {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 220px;
+  margin: 0 auto;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+
 .popup img.mission {
   display: block;
   width: 100%;
