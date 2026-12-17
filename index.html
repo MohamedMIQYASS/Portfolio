@@ -54,7 +54,7 @@
         <div class="container">
 
             <div class="hero" id="presentation">
-                <h2>Mohamed <span>MIQYASS</span></h2>
+                <h1>Mohamed <span>MIQYASS</span></h1>
             
                 <div class="terminal" id="terminal">
                     <div class="terminal_header">
@@ -261,10 +261,18 @@
                                 <img src="img/info.png" alt="" width="20" height="20">
                             </button>
                         </article>
+                        <article class="E4">
+                            <img src="img/logo-glpi.png" class="glpi" alt="glpi" loading="lazy">
+                            <h4>Mise en place d'une solution de gestion de tickets - GLPI</h4>
+                            <p>2ème année de BTS SIO - Parcours de professionnalisation</p>
+                            <button type="button" class="btn" data-popup-target="popup-mission3" aria-haspopup="dialog" aria-label="Afficher les activités réalisées sur le projet">
+                                <img src="img/info.png" alt="" width="20" height="20">
+                            </button>
+                        </article>
+                        
                     </div>
                 </section>
             </div>
-
             <div class="content-section" id="veille">
                 <h2>Veille</h2>
                 <div class="veille-presentation">
@@ -275,7 +283,7 @@
                         <strong>Côté réseaux</strong> : configuration des switchs et routeurs, création de VLAN, règles de pare-feu, supervision de la disponibilité des équipements.</p>
                         <p>J'étudie pour cela <strong>Python, PowerShell, Ansible et Terraform</strong>, afin de gagner du temps, limiter les erreurs humaines et améliorer la gestion des infrastructures.</p>
                     </div>
-                    <video controls autoplay muted playsinline preload="auto" poster="apercu.jpg">
+                    <video controls playsinline preload="metadata" poster="apercu.jpg">
                         <source src="video/veille.mp4" type="video/mp4">
                         Votre navigateur ne supporte pas la lecture de vidéos HTML5.
                     </video>
@@ -284,11 +292,11 @@
                     <h3 class="veille-sources-title">Mes sites de veille</h3>
                     <p class="veille-sources-intro">Les 2 sites qui m'ont aidé à effectuer la veille</p>
                     <div class="veille-sources-list">
-                        <a class="veille-source" href="https://www.inoreader.com/all_articles" target="_blank" rel="noopener noreferrer">
+                        <a class="veille-source" href="https://www.inoreader.com/" target="_blank" rel="noopener noreferrer">
                             <img src="img/inoreader.png" alt="Logo Inoreader" loading="lazy">
                             <h4>Inoreader</h4>
                         </a>
-                        <a class="veille-source" href="https://feedly.com/i/my/me" target="_blank" rel="noopener noreferrer">
+                        <a class="veille-source" href="https://feedly.com/" target="_blank" rel="noopener noreferrer">
                             <img src="img/feedly-logo.b8daba29.png" alt="Logo Feedly" loading="lazy">
                             <h4>Feedly</h4>
                         </a>
@@ -336,7 +344,7 @@
         </div>
         <div class="depot-git">
             <p>Dépôt GitHub du Portfolio :</p>
-            <a href="https://github.com/MohamedMIQYASS/Portfolio.git" target="_blank" rel="noopener noreferrer" aria-label="Dépôt GitHub du portfolio"><img src="img/github.png" class="git" alt="GitHub" loading="lazy"></a>
+            <a href="https://github.com/MohamedMIQYASS/Portfolio" target="_blank" rel="noopener noreferrer" aria-label="Dépôt GitHub du portfolio"><img src="img/github.png" class="git" alt="GitHub" loading="lazy"></a>
         </div>
         <p>© Mohamed MIQYASS - 2026</p>
     </footer>
@@ -461,11 +469,31 @@
         <h4 class="popup-docs-title">Documentations </h4>
         <ul class="popup-list popup-docs">
             <li><a href="doc/GSB - Contexte.pdf" target="_blank" rel="noopener noreferrer">Contexte de la mission</a></li>
-            <li><a href="doc/GSB - Contexte.pdf" target="_blank" rel="noopener noreferrer">Cablage du réseau</a></li>
+            <li><a href="doc/GSB - Contexte.pdf" target="_blank" rel="noopener noreferrer">Câblage du réseau</a></li>
         </ul>
         <button type="button" class="popup-ok" data-popup-close>OK</button>
     </div>
 
+    <div class="popup" id="popup-mission3" role="dialog" aria-modal="true" aria-labelledby="popup-mission3-title">
+        <h3 id="popup-mission3-title">But du projet</h3>
+        <p>Le but de ce projet était d'inventer une ESN (avec différents types d'utilisateurs et de problèmes) et ainsi mettre en place une solution de gestion de ticket GLPI qui permettrait de répondre aux différentes problématiques techniques que peut rencontrer l'entreprise</p>
+        <img src="img/screen glpi.png" class="mission3" alt="Mission3" loading="lazy">
+        <h3 id="popup-mission3-subtitle">Outils utilisés</h3>
+        <div class="popup-imgs">
+            <img src="img/apache.webp" alt="Logo Apache" loading="lazy">
+            <img src="img/mariadb.png" alt="Logo MariaDB" loading="lazy">
+            <img src="img/php.png" alt="Logo PHP" loading="lazy">
+            <img src="img/mysql.png" alt="Logo MySQL" loading="lazy">
+            <img src="img/Debian_logo.png" alt="Logo Debian" loading="lazy">
+            <img src="img/Proxmox-logo.png" alt="Logo Proxmox" loading="lazy">
+        </div>
+        <h4 class="popup-docs-title">Documentations </h4>
+        <ul class="popup-list popup-docs">
+            <li><a href="doc/BLOC 1 Mise en place de GLPI.pdf" target="_blank" rel="noopener noreferrer">Procédure réalisée</a></li>
+            <li><a href="doc/consignes GLPI.pdf" target="_blank" rel="noopener noreferrer">Consignes</a></li>
+        </ul>
+        <button type="button" class="popup-ok" data-popup-close>OK</button>
+    </div>
     <div class="popup popup-contact" id="popup-contact" role="dialog" aria-modal="true" aria-labelledby="popup-contact-title">
         <button type="button" class="popup-close" data-popup-close aria-label="Fermer">×</button>
         <h3 id="popup-contact-title">Me contacter</h3>

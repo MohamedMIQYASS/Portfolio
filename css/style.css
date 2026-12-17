@@ -277,7 +277,7 @@ nav li a:hover img {
   padding: 60px 20px;
 }
 
-.hero h2 {
+.hero h1 {
   flex: 1 1 280px;
   margin: 0;
   font-family: "Bebas Neue", sans-serif;
@@ -286,7 +286,7 @@ nav li a:hover img {
   text-align: left;
 }
 
-.hero h2 span {
+.hero h1 span {
   display: block;
   color: var(--accent);
 }
@@ -549,6 +549,7 @@ body.terminal-maximized { overflow: hidden; }
 }
 
 .Competences a {
+  color: var(--text);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1103,7 +1104,7 @@ footer .depot-git {
     padding: 40px 12px;
   }
 
-  .hero h2 {
+  .hero h1 {
     font-size: 3.5rem;
   }
 
@@ -1344,4 +1345,17 @@ footer { border-top: 3px solid transparent; border-image: var(--accent-gradient)
 @media (max-width: 900px) {
   .veille-presentation { grid-template-columns: 1fr; }
   .veille-presentation video { margin-top: 12px; }
+}
+
+/* capture GLPI */
+#popup-mission3 { width: 640px; }
+
+.popup img.mission3 {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 45vh;
+  margin: 16px 0;
+  object-fit: contain;
+  border-radius: 6px;
 }
